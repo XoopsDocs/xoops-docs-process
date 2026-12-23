@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: How to Write XOOPS Documentation
+  structure:
+    - type: space
+      key: space-xoops-docs-process
+      title: How to Write XOOPS Documentation
+      path: xoops-docs-process
+      default: true
+      content:
+        directory: ./
